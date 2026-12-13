@@ -1,46 +1,38 @@
 # Hi, I'm Lukáš
 
-Based in Olomouc, Czech Republic. I've spent nearly two decades in IT —
-starting as a hands-on technician, growing through team leadership,
-and these days mostly working on cybersecurity, strategy, and architecture.
-After hours, I return to what brought me into IT in the first place — writing code.
+Consultant and lecturer in cybersecurity, IT strategy and enterprise architecture.
+I've been in IT since 2007, from servers and networks to cybersecurity, strategy and architecture.
+I translate between technology and management, in both directions.
+After hours I write my own apps and browser extensions.
 
-> *"The well-being of people around me is my main goal. And if I can contribute
-> to it, I'll do everything I can."*
+> *"I like it when technology serves people, not the other way round."*
 
----
+## What I work on
 
-## What occupies my professional time
+- **Cybersecurity** — ISMS under ISO/IEC 27001, NIS2 and DORA readiness, hands-on experience as a security director under the Czech Cybersecurity Act
+- **IT service management** — ISO/IEC 20000-1, budgets and suppliers, internal audits (ISO 9001, ISO/IEC 20000-1, ISO/IEC 27001)
+- **IT strategy and enterprise architecture** — the target state of IT and the way there, with TOGAF
+- **AI in companies** — practical and secure adoption
+- **Digitalisation and automation** — turning paperwork into processes that run by themselves
+- **Teaching** — cybersecurity, AI in practice, management tools, building websites and apps
 
-- **Cybersecurity and information security** — frameworks, governance, NIS2, ISO 27001
-- **Enterprise architecture** — designing the bigger picture (TOGAF, ISO 20000)
-- **AI in enterprise** — practical adoption, not hype (IBM watsonx certified)
-- **Leading teams and projects** — people, planning, decisions
-- **Teaching** — cybersecurity, management, web fundamentals
+## What I build
 
-## What I do for fun
+- **[Unread Counter for Fastmail](https://www.elner.dev/extensions/unread-counter-for-fastmail/)** — shows unread Fastmail e-mails on the toolbar icon. Free for Chrome, Edge and Firefox.
+- More small tools on **[elner.dev](https://www.elner.dev/)**.
 
-- **PHP** — vanilla as default, frameworks as an option
-- **HTML5, CSS3, jQuery** — W3C-valid, clean code, no inline styles
-- **Tabler** — clean, accessible UI components when I need a head start
-- **Google Material Design 3 (Material You)** — when adaptive, expressive design fits the project
-- **AI-assisted development** — experimenting with Claude Code in my daily workflow
+## Tools I enjoy
+
+PHP (vanilla by default), HTML5, CSS3, JavaScript and jQuery, MariaDB and SQLite,
+Material Design 3, Git, and AI-assisted development with Claude Code.
 
 ## My approach to code
 
-- **Tabs &rsaquo; spaces** — flexible indentation that respects how each developer reads code
-- **Readability &rsaquo; cleverness** — code is read far more often than it's written
-- **Standards &rsaquo; trends** — what's universally supported today will work tomorrow
-- **Simplicity &rsaquo; complexity** — the best solution is usually the one you didn't have to build
-
-## Public projects
-
-*(working on a few things, links coming soon)*
-
-## Beyond code
-
-Olomouc · swimming · music · film
+- **Tabs › spaces** — flexible indentation that respects how each developer reads code
+- **Readability › cleverness** — code is read far more often than it's written
+- **Standards › trends** — what's universally supported today will work tomorrow
+- **Simplicity › complexity** — the best solution is usually the one you didn't have to build
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/lukaselner)
+[lukaselner.cz](https://www.lukaselner.cz) · [elner.dev](https://www.elner.dev) · [LinkedIn](https://www.linkedin.com/in/lukaselner/)
